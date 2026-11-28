@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research Brief — 2026-11-27</title>
+<title>Research Brief — 2026-11-28</title>
 <style>
   :root {
     --bg: #fdfdfb;
@@ -68,64 +68,52 @@
 </head>
 <body>
 
-<p class="meta">2026-11-27 · ~5 minute read</p>
+<p class="meta">2026-11-28 · ~6 minute read</p>
 
 <h2>Today</h2>
 
-<p class="headline"><strong>1. Google's own health-AI documentation shows how it runs similarity search over a 65,802-slide pathology archive using nothing but unsupervised clustering and plain distance math.</strong></p>
-<p>Each slide is broken into roughly 18,000 small image patches and embedded; clustering compresses that down to about 500 representative embeddings per slide; the resulting ~33 million vectors sit in a database indexed for cosine-similarity lookup, and a full-archive search runs in about 30 seconds. No manual labels appear anywhere in the pipeline — clustering shrinks the index, then plain distance math ranks it. It's close to the architecture we've been sketching for our own retrieval layer, so this is a genuine real-world precedent at scale.</p>
-<a class="btn" href="https://developers.google.com/health-ai-developer-foundations/blogs/idc-image-search">Read the source →</a>
+<p class="headline"><strong>1. Pinterest ripped the vision encoder out of its AI shopping assistant and replaced it with its own precomputed image embeddings, cutting inference cost by roughly 90% and latency by about 20 times.</strong></p>
+<p>The assistant, built on the Qwen3-VL model, had that vision layer removed and was fine-tuned instead on Pinterest's own proprietary embeddings, computed in advance rather than at the moment of each search. Pinterest's own CTO says processing images at query time, without that precomputation step, would have made response times "20 times worse." A real-world, numbers-backed answer to a question central to any visual-search system: compute once and reuse, or re-process every time a query comes in. Here, precomputing wins decisively, and we're watching this exact fork in our own retrieval layer.</p>
+<a class="btn" href="https://venturebeat.com/ai/pinterest-cut-ai-costs-90-by-gutting-a-frontier-models-vision-layer/">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>2. The European Southern Observatory's ALMA Science Archive has quietly shipped a "morphological image similarity search" across 455,000+ astronomical images.</strong></p>
-<p>Pick one image and the system returns the 1,000 most visually similar, ranked by a self-supervised model trained to ignore rotation and scale — no caption or metadata field involved. It's actually been live about a year; the announcement page's own dates (published December 2025, updated this month) make clear it isn't the breaking news its web address implied. Carried anyway as the clearest working example yet of connecting images purely by visual distance, with interactive re-ranking built in.</p>
-<a class="btn" href="https://eso.org/sci/facilities/alma/news/announcements/alma-ann251127b.html">Read the source →</a>
+<p class="headline"><strong>2. Sound designer Yuri Suzuki's London solo show displays his own studio's 2001 and 2011 reference maps next to the physical models and prototype soundtracks that came out of them.</strong></p>
+<p>"Onomatopia," on at Osh Gallery through early January, shows the Disney World 40th-anniversary map Suzuki made in 2001 and a fact-and-fiction map of Margate the art unit Åbäke made during a 2011 residency, laid out beside physical models and prototype audio to narrate how the finished pieces actually developed. A working designer's own in-between-state material, museum-displayed rather than discarded — exactly the kind of process record we think is worth keeping.</p>
+<a class="btn" href="https://www.axismag.jp/posts/2026/11/730997.html">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>3. Japan's Cabinet secretariat has published a five-year national digital-archiving strategy for 2026–2030 — and across 47 pages, it never once mentions image-similarity search, architectural drawings, or redevelopment-driven demolition.</strong></p>
-<p>The plan was decided in May 2025 by two renewed government archiving councils (not the Intellectual Property Strategy Headquarters, as secondary coverage had it — corrected here against the document's own cover page, after the original government link went dead and had to be tracked down on a different domain). It sets national targets for metadata standardization, digitization of national museum holdings, and open commercial licensing of cultural-property data. It reads as a metadata and licensing document, not a capture-method one — notable as much for what it skips as for what it covers.</p>
-<a class="btn" href="https://www.cas.go.jp/jp/seisakukaigi/titeki2/pdf/archive_2026-2030.pdf">Read the source →</a>
+<p class="headline"><strong>3. A heritage-digitization program in Ukraine shows who else pays for this kind of work when there's no buyer — a corporate CSR fund, the US State Department, and a university, together.</strong></p>
+<p>Over three years, the nonprofit CyArk and partner Archaïc trained 32 Ukrainian heritage professionals from ten institutions to digitize at-risk sites themselves, funded by Iron Mountain's corporate philanthropy arm, the State Department's Ambassadors Fund for Cultural Preservation, and Jagiellonian University in Krakow — independently confirmed by Radio Free Europe/Radio Liberty. A concrete alternative to a product sale: fund the capability transfer, hand over the skills and the equipment, let the people on the ground do the capturing.</p>
+<a class="btn" href="https://amerisurv.com/2026/02/18/cyark-and-international-coalition-launch-virtual-museum-to-preserve-and-share-ukraines-at-risk-heritage/">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>4. The photo-management tool Excire Foto 2027 just extended its offline, subscription-free visual-similarity search to video.</strong></p>
-<p>The update pulls searchable frames out of each clip — by face, person, keyword or plain visual similarity — with no cloud upload involved; a matched frame opens the video at that exact moment or seeds a fresh similarity search. Everything runs locally on Windows or Mac, and the update is free for existing owners of the $249 one-time-purchase product. A shipping consumer product doing almost exactly this kind of search, priced the way we think about pricing: one-time, local, no subscription.</p>
-<a class="btn" href="https://www.photoworkout.com/?p=223971">Read the source →</a>
+<p class="headline"><strong>4. Raspberry Pi's own tutorial runs Google's LiteRT edge-AI toolkit on the Raspberry Pi 5 — EfficientNet-B1 image classification and the Gemma 4 E2B language model, with experimental GPU acceleration.</strong></p>
+<p>Vendor documentation confirming that the Raspberry Pi 5 — the board we're building on — runs on-device vision inference today, which bears on how a device might decide for itself when something is worth capturing. The GPU path is explicitly experimental and currently slower than the CPU — worth knowing before betting on it.</p>
+<a class="btn" href="https://www.raspberrypi.com/news/get-started-with-litert-on-raspberry-pi/">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>5. Design magazine Disegno's profile of designer Konstantin Grcic notes that the plastic seat of his rentable "Thing" furniture platform started life as a wooden prototype, abandoned on the way to the shipped material.</strong></p>
-<p>Grcic frames his own design philosophy against "pure checklist products" that are "neither radical nor really functional," preferring designs that give structure without dictating use. It's a clean, publisher-documented example of exactly the kind of abandoned-choice, in-between-state material worth preserving alongside a finished creative work — the version that didn't ship, kept next to the version that did.</p>
-<a class="btn" href="https://disegnojournal.com/newsfeed/thingness-konstantin-grcic">Read the source →</a>
+<p class="headline"><strong>5. Two digital-asset-management vendors, IntelligenceBank and Rebrandly, merged into a new company, Radiate, betting that bundling asset management with branded-link tracking outsells either alone.</strong></p>
+<p>No financial terms were disclosed; the pitch is "connecting the content lifecycle" end to end, with one customer, the gambling operator Tabcorp, reportedly cutting asset-turnaround time from up to seven days to twenty minutes. A read on how incumbent digital-asset-management software competes right now — lifecycle bundling and workflow-speed metrics, the opposite axis from the plain visual-similarity search we're pursuing.</p>
+<a class="btn" href="https://martechedge.com/news/intelligencebank-and-rebrandly-merge-to-form-radiate-connecting-the-content-lifecycle">Read the source →</a>
 
 <hr>
 
 <h2>Yesterday's deep dive</h2>
 
-<p>A deep dive into a Japanese national archive's "item visualization map" found it wrong on scale and mechanism. The map holds only about 1.25 million points — roughly a quarter of the items that carry a thumbnail, and well under 4% of the full multi-million-record registry — with over a hundred source collections absent entirely. The national library names the underlying model in print as OpenAI's CLIP, with cluster labels auto-extracted from item titles; the only genuinely label-free part of the whole system is the placement of the dots themselves, and even that encoder has never been published. The same archive has in fact run keyword search, text-to-image and image-to-image search side by side for years. Across the wider field, these similarity-map features reliably outlast any published evaluation of whether they actually work.</p>
-
-<hr>
-
-<h2>This week</h2>
-
-<p>Three technical deep dives this week converged on one verdict: shortcuts that avoid fully re-building a visual-search index after swapping in a better image model buy only about half the quality benefit of a plain rebuild, and only pay off on archives far larger than ours — rebuilding from scratch is cheaper at our scale. The real hazard, newly measured, is a half-migrated index, where mixing old and new embeddings quietly makes results worse while both ends of the system look healthy.</p>
-
-<p>Every national-scale "label-free" visual search that actually shipped this year turns out to lean on text somewhere underneath — a theme that recurred across multiple institutions this week. A separate finding on human similarity judgment explains why: people agree with each other only about two-thirds of the time on what counts as "similar," so no single automated measure can promise it matches what a given viewer meant.</p>
-
-<p>This week's evidence also split the money question cleanly: capturing cultural and creative material is well funded almost everywhere — subsidies, grants, salvage budgets — but nothing obliges or pays anyone to make what's captured reachable afterward. A government audit found most municipalities keep excavated artifacts undisclosed, and even a state-run rights marketplace still can't publish a price for archive access.</p>
+<p>A deep dive into who actually prices heritage images found that one archive's headline revenue-sharing figure — "¥3.3 million," as reported in prose — doesn't match the institution's own stated per-item rate, which works out closer to ¥192,000: an unreconciled discrepancy. It also found that the "free" tier most agencies advertise is really just the low-resolution tier; that the agency collecting payment publishes its price list but never the split it pays back to the rights-holder; and that nobody anywhere in the pricing record charges anything specific for machine-learning use of images — that use case simply isn't priced yet.</p>
 
 <hr>
 
 <h2>Needs your answer</h2>
 
-<p>Five open questions right now, each about research direction:</p>
-<p class="q">— whether capture-time cryptographic signing should become a standing research thread.</p>
-<p class="q">— whether disaster-driven loss of undesignated heritage buildings should become a standing research angle alongside redevelopment-driven loss.</p>
-<p class="q">— whether who-may-publish-a-captured-record (rights and permissions) should become a standing research thread.</p>
-<p class="q">— whether to keep following a government-funded preservation programme for manga and anime source material as a comparison point.</p>
-<p class="q">— whether to start tracking individual objects within a single photograph, each findable on its own, rather than whole-photograph similarity alone.</p>
+<p>Three open questions right now, all about research direction:</p>
+<p class="q">— whether capture-time cryptographic signing of images (proving a photo hasn't been altered since the moment it was taken) should become a standing research thread.</p>
+<p class="q">— whether to keep following a Japanese government-funded preservation programme for manga and anime source materials as the nearest comparison for creative-process archiving, given the same law covers fine art and photography but the programme doesn't fund those.</p>
+<p class="q">— whether who-gets-to-publish a captured record should become a standing research thread alongside capture and preservation, after a deep dive found a government paid millions of euros for publication rights to a collection its own museum already held.</p>
 <a class="btn" href="https://github.com/sideri-dev/sideri-research/edit/main/QUESTIONS.md">Answer on GitHub →</a>
 
 <footer>
