@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research Brief — 2026-11-29</title>
+<title>Research Brief — 2026-11-30</title>
 <style>
   :root {
     --bg: #fdfdfb;
@@ -68,43 +68,43 @@
 </head>
 <body>
 
-<p class="meta">2026-11-29 · ~6 minute read</p>
+<p class="meta">2026-11-30 · ~6 minute read</p>
 
 <h2>Today</h2>
 
-<p class="headline"><strong>1. Singapore's Urban Redevelopment Authority named three specific buildings freshly gazetted for conservation: Orchard Road Presbyterian Church, 319 Pasir Panjang Road (Starpoint), and 1 Bedok Avenue (Villa Haji Kahar).</strong></p>
-<p>Minister Chee Hong Tat credited the owners of these three for "a collaborative approach" with the agency on preserving them. Independently confirmed by SUTD's own news page and The Star Malaysia. A concrete, named look at what's actually entering a Southeast Asian conservation register right now, rather than a general policy statement.</p>
-<a class="btn" href="https://www.ura.gov.sg/news/media/pr26-78/">Read the source →</a>
+<p class="headline"><strong>1. A tiny, 1,876-parameter model inspired by a fruit fly's visual circuitry beats a network two hundred times larger at reading real, noisy architectural drawings.</strong></p>
+<p>Frozen after training only on simple motion, the connectome-wired model loses almost no accuracy under scan noise and thickened pen strokes, where the much larger trained network drops sharply — on real drawing sheets it reaches 0.505 average precision against the larger network's 0.415. Rewiring the connectome at random while keeping its statistics erases the advantage, so the gain traces to the front-end wiring itself, not to scale. A direct, quantified test of exactly the material class — sketches, line drawings, architectural sheets — that matters for organizing images without labels under real rather than synthetic noise.</p>
+<a class="btn" href="https://arxiv.org/abs/2609.24565">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>2. A new research paper tests whether grouping images purely by visual similarity, with no labels, can recover real biological classification — and finds it works down to a point, then stalls.</strong></p>
-<p>Running standard clustering methods over a frozen biology-focused image model's embeddings — no fine-tuning, no labels used during the clustering itself — correctly recovers family-level groupings most of the time, and genus-level groupings somewhat less reliably, but falls apart trying to distinguish closely related species. It's a clean, quantified test of exactly the "connect by visual similarity, no labels" idea we're interested in, including an honest account of where that approach breaks down: distinguishing very similar, fine-grained differences.</p>
-<a class="btn" href="https://arxiv.org/abs/2609.17218">Read the source →</a>
+<p class="headline"><strong>2. Raspberry Pi OS is moving to daily-built download images and dropping bundled Chromium and Firefox outright.</strong></p>
+<p>Previously refreshed "every few months," the OS images now rebuild every day, and a first-boot wizard offers a browser instead of shipping one, because — in the Raspberry Pi Foundation's own words — "a significant proportion of exploits are being found in browsers." One correction to the original pickup on this story: the phrase "major source of recent vulnerabilities" doesn't actually appear on the page; the underlying point stands, that particular quote didn't. We're building our own prototype on the Raspberry Pi 5, so this release-cadence and software-baseline change affects what we'd be provisioning the device from directly.</p>
+<a class="btn" href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>3. The printing and digitization company TOPPAN has signed a partnership with the Smithsonian's National Museum of Asian Art, with a virtual-reality reconstruction of the museum's Peacock Room due in early 2027.</strong></p>
-<p>Confirmed independently through TOPPAN's own Japanese-language announcement, which matches the English version's target date exactly. Neither side disclosed a dollar figure or a contract length — which is itself informative: institutional heritage-digitization deals of this kind tend to be structured as open-ended relationships rather than priced per item, a useful data point for how a major incumbent in this space actually operates.</p>
-<a class="btn" href="https://news.marketersmedia.com/national-museum-of-asian-art-partners-with-toppan-to-launch-new-digital-and-virtual-reality-projects/89196931">Read the source →</a>
+<p class="headline"><strong>3. A new academic framework uses the IIIF image standard to keep an archive's internal structure intact instead of flattening it into loose images.</strong></p>
+<p>Its starting complaint is blunt: most digitization today "is intended mostly to scan documents and make the outcome images available online," losing the relationships — the "archival bond" — that order documents into coherent units. Tested on a real film-archive collection, it's a concrete precedent, in a standard already worth tracking for preservation, for exporting captured images with their relationships preserved rather than as an undifferentiated dump.</p>
+<a class="btn" href="https://arxiv.org/abs/2601.14823">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>4. A private-equity-backed library-software company, Soutron Global, has acquired Biblionix — its third such acquisition since 2024 — folding four separate library systems into one platform serving more than 7,000 US public libraries.</strong></p>
-<p>Soutron's own announcement confirms the deal folds in Biblionix's Apollo and Artemis systems, joining two earlier acquisitions. No independent news coverage of the deal exists yet — only a deal-database listing confirming the date. The pattern worth watching is private-equity consolidation among library and archive software vendors, which raises a real question: who holds your records when the vendor changes hands, gets acquired again, or shuts a product down.</p>
-<a class="btn" href="https://www.soutron.com/blog/general/soutron-global-acquires-biblionix-adding-apollo-and-artemis-to-its-growing-library-archive-and-digital-preservation-technology-platforms/">Read the source →</a>
+<p class="headline"><strong>4. Artmarket.com's new "Artprice Visual Search" pairs image-similarity matching with 23 million annotated art records and up to 180 structured fields per work, because the company found visual similarity alone couldn't establish authorship.</strong></p>
+<p>It returns a ranked list of 49 visually related works with relevance scores, but layers in provenance and technique data because, as the company itself states, visually similar works "are not necessarily connected by authorship, provenance or historical context." Commercial access opens behind higher-priced subscription tiers starting January 2027. Live, real-world counter-evidence against the idea that pure visual similarity, with no labels, is enough on its own — worth sitting with, since it cuts directly against a design principle we've adopted.</p>
+<a class="btn" href="https://techedgeai.com/?p=43691">Read the source →</a>
 
 <hr>
 
-<p class="headline"><strong>5. The Japanese developer and architecture firm Mitsubishi Jisho Design has turned its own 130-year architectural drawing archive into a heritage-documentation service it sells to others, including a 2025 digital archive of its own redeveloped Marunouchi buildings in Tokyo.</strong></p>
-<p>The firm's Architectural Heritage Design Office uses building-information-modeling software to record and analyze historic structures, and its "Gakushikaikan Digital Archive" release includes a full 3D model of that building's ballroom as originally completed. No pricing or named clients were disclosed. A concrete, named example of a different way heritage archiving gets paid for: a developer funding and owning its own record, rather than an institution buying a service — captured at exactly the moment before redevelopment that matters most.</p>
-<a class="btn" href="https://www.mjd.co.jp/en/solutions/heritage-design/04/">Read the source →</a>
+<p class="headline"><strong>5. A weaker but still useful find: an open-source plugin brings multi-light photometric-stereo capture — the technique behind the "RTI dome" setups used in heritage documentation — into Meshroom, a free photogrammetry tool.</strong></p>
+<p>The paper itself frames its contribution modestly, as assembling existing methods rather than inventing new ones, and gives no quantitative results at all. A named, open-source precedent worth knowing about for anyone adding controlled-light capture to an archiving workflow.</p>
+<a class="btn" href="https://arxiv.org/abs/2609.15833">Read the source →</a>
 
 <hr>
 
 <h2>Yesterday's deep dive</h2>
 
-<p>A deep dive re-read a widely reported story about a major online platform gutting its AI vision model to use precomputed image embeddings instead, and found the headline "90% cost cut, 30% accuracy gain" exists only in a journalist's framing — never in a direct quote, with no baseline or method stated anywhere. What does hold up, across the company's own newsroom posts, three earnings calls and a chipmaker's case study, is the underlying architecture — precomputing image embeddings in advance rather than processing them at the moment of each search — but the real, independently confirmed numbers are smaller than reported (roughly 7x average latency improvement, not 20x or 90%). The saving in that story is entirely on the side of the stored collection, and that company has run this way since 2015 — which matters to us because we already precompute our own collection at the time each image is captured, so there's no equivalent saving left for us to find there. The one real open cost question is elsewhere: when someone searches with a brand-new image rather than one already in the collection, a search engine's own 2018 benchmark shows a roughly sixfold slowdown for that fresh-image case — and no equivalent number yet exists for the hardware we're building on.</p>
+<p>A deep dive read Singapore's three newest conservation designations at the actual government gazette and found that "gazetted" means two different events in the regulator's own records — ministerial approval in one place, publication in another — with the agency's own mapping data mixing both under a single date field. More importantly: nothing requires a measured record of a building before or during its own conservation designation. The regulator's own conservation principles call for documenting the "technical aspects and process" of conservation work across more than 7,200 buildings, but with no format, instrument, or custodian ever specified anywhere. One architect's own practice archive for a newly conserved building left the country as a gift to a Hong Kong museum back in 2015, where it's now viewable only by appointment.</p>
 
 <hr>
 
