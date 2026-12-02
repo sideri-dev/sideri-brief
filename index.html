@@ -2,115 +2,181 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research Brief — 2026-12-01</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Brief — 2026-12-02</title>
 <style>
   :root {
-    --bg: #fdfdfb;
+    --bg: #faf9f6;
     --fg: #1a1a1a;
-    --muted: #666666;
-    --rule: rgba(0,0,0,0.12);
-    --btn-bg: #1a1a1a;
-    --btn-fg: #ffffff;
+    --muted: #5a5a5a;
+    --accent: #0a5c36;
+    --card: #ffffff;
+    --border: #e3e0d8;
+    --button-bg: #0a5c36;
+    --button-fg: #ffffff;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #121212;
-      --fg: #e8e8e6;
-      --muted: #a0a0a0;
-      --rule: rgba(255,255,255,0.14);
-      --btn-bg: #e8e8e6;
-      --btn-fg: #121212;
+      --bg: #15171a;
+      --fg: #e9e7e2;
+      --muted: #a3a09a;
+      --accent: #6fcf97;
+      --card: #1c1f23;
+      --border: #2c2f33;
+      --button-bg: #6fcf97;
+      --button-fg: #0d1a13;
     }
   }
   * { box-sizing: border-box; }
-  html { background: var(--bg); }
   body {
-    background: var(--bg);
-    color: var(--fg);
-    font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
     font-size: 18px;
     line-height: 1.7;
-    max-width: 42rem;
-    margin: 0 auto;
+    background: var(--bg);
+    color: var(--fg);
+    margin: 0;
     padding: 2.5rem 1.25rem 4rem;
   }
-  p { margin: 0 0 1.1em; }
-  h2 {
-    font-size: 1.05rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin: 2.8rem 0 1.4rem;
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
   }
-  .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 2.2rem; }
-  .headline { margin: 0 0 0.6em; }
-  .btn {
-    display: block;
-    width: 100%;
-    text-align: center;
-    background: var(--btn-bg);
-    color: var(--btn-fg);
-    padding: 0.95rem 1rem;
-    margin: 1.1rem 0 0;
-    border-radius: 10px;
-    text-decoration: none;
+  header.page-head {
+    margin-bottom: 2.5rem;
+  }
+  header.page-head .date {
+    font-size: 1.1rem;
     font-weight: 600;
+    color: var(--fg);
   }
-  hr {
+  header.page-head .readtime {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-top: 0.25rem;
+  }
+  h2.section-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 3rem 0 1.5rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+  }
+  article.item {
+    margin-bottom: 2.75rem;
+  }
+  article.item p.headline {
+    font-weight: 700;
+    font-size: 1.08rem;
+    margin: 0 0 0.9rem;
+  }
+  article.item p {
+    margin: 0 0 1rem;
+  }
+  a.source-button, a.cta-button {
+    display: block;
+    text-align: center;
+    width: 100%;
+    background: var(--button-bg);
+    color: var(--button-fg);
+    text-decoration: none;
+    padding: 0.85rem 1rem;
+    border-radius: 0.6rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 0.75rem;
+  }
+  hr.divider {
     border: none;
-    border-top: 1px solid var(--rule);
-    margin: 2.6rem 0;
+    border-top: 1px solid var(--border);
+    margin: 2.5rem 0;
   }
-  .q { margin: 0 0 0.9em; }
-  footer { margin-top: 3rem; }
+  .dossier-box, .questions-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.8rem;
+    padding: 1.25rem 1.5rem;
+  }
+  .questions-box p.count {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+  footer.page-foot {
+    margin-top: 3.5rem;
+    text-align: center;
+  }
 </style>
 </head>
 <body>
+<main>
 
-<p class="meta">2026-12-01 · ~6 minute read</p>
+<header class="page-head">
+  <div class="date">December 2, 2026</div>
+  <div class="readtime">~6 minute read</div>
+</header>
 
-<h2>Today</h2>
+<h2 class="section-title">Today</h2>
 
-<p class="headline"><strong>1. Two AI networks trained to decode animal calls just failed in exactly the way a classic biology idea predicts they would.</strong></p>
-<p>Researchers pitted two deep neural networks — one trained on animal vocalizations, one on human speech — against a simple acoustic-similarity baseline at decoding meaning in animal calls. Both networks beat the baseline, but both still grouped together calls that mean different things, separated calls that mean the same thing, and missed escalating urgency across a sequence that a human listener catches immediately. The lead author put it directly: AI "focuses on the physical properties of a sound, but this does not mean that it understands the meaning attributed to it... it is no substitute for the perspective of the animal itself." It's sharp evidence for a bet we've made ourselves: that raw similarity in a sound or an image's physical properties doesn't line up with what actually carries meaning to whoever is receiving it, which is why we're holding off on similarity-based search until we have a deeper, personal model of what someone actually finds meaningful.</p>
-<a class="btn" href="https://www.eurekalert.org/news-releases/1144253">Read the source →</a>
+<article class="item">
+  <p class="headline">Getty Images filed prepackaged Chapter 11 on October 21; its public equity is wiped and the Getty family plus Koch Equity Development are recapitalizing for up to $533 million.</p>
+  <p>Q3 revenue was $234.0 million, down 2.5% year over year, and the company posted a $564.5 million net loss on a $563.2 million non-cash goodwill writedown. The equity holders lose everything; the archive itself does not — it keeps operating, now under new private owners, with $143 million of debtor-in-possession financing carrying it through a roughly 55-to-75-day confirmation and emergence timeline.</p>
+  <p>That's a real answer to who holds custody when a vendor fails: durability here comes from the archive's own resale value as an asset, not from any promise to the people who stored images with it — worth noting against our own instinct that this kind of record should belong to the person who made it, not to a platform.</p>
+  <a class="source-button" href="https://www.sec.gov/Archives/edgar/data/0001898496/000121390026111193/ea030922501ex99-1.htm">Read the source →</a>
+</article>
 
-<hr>
+<article class="item">
+  <p class="headline">A peer-reviewed paper argues that metabolism and microbiome biology undercut enactivism's core claims about autopoiesis.</p>
+  <p>The authors write that "a closer look at metabolism and microbiota-host interactions places pressure upon some of the core 'autopoietic' concepts of enactivism, including self-production, autonomy, and operational closure," and that what biology shows instead is heteronomy and symbiosis — organisms constituted by what's outside them, not self-producing wholes. Their conclusion: enactivism "needs to moderate its commitments to autopoietic theory."</p>
+  <p>That bears on how far we can lean on autopoietic language when describing how our own image-understanding work actually behaves — a live scholarly dispute, single-source for now, worth tracking.</p>
+  <a class="source-button" href="https://doi.org/10.1177/10597123251405680">Read the source →</a>
+</article>
 
-<p class="headline"><strong>2. A new study locates exactly where "grounding" happens inside a vision-language model — and it isn't simply a function of scale.</strong></p>
-<p>Using a controlled, causal evaluation, researchers found that linking words to what they refer to concentrates in the middle layers of these models, where attention mechanisms pull in information about the environment to predict the words that follow. The effect holds across multimodal dialogue systems and across very different model architectures, but not in older, simpler recurrent networks. It's a mechanistic answer, not a philosophical one, to a question that matters for any system — including the one we're building — that has to connect what it perceives to how it describes it. The paper has been accepted at ICML 2026, a top machine-learning conference, not left sitting unreviewed as a preprint claim.</p>
-<a class="btn" href="https://arxiv.org/abs/2510.13796">Read the source →</a>
+<article class="item">
+  <p class="headline">A new auditing framework shows a toy AI agent can name the parts of a scene correctly while still failing to combine them the way its own stated rule says it should.</p>
+  <p>The method audits "grounding claims against a declared semantic standard," and in its gridworld test, the agent "interprets individual symbols accurately but fails a withheld combination" — recognition without composition.</p>
+  <p>It's a concrete method for a question we care about directly: whether a visual model's internal representation is "grounded" in any defensible sense, which bears on how a claim to surface affinities a person hasn't noticed themselves should be evidenced rather than asserted.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2512.06205">Read the source →</a>
+</article>
 
-<hr>
+<article class="item">
+  <p class="headline">The Rijksmuseum's visual-search feature, live site-wide since early December 2025, runs on DINOv2 embeddings and Segment Anything — and comes with real cost numbers.</p>
+  <p>Visitors can now explore the Collection Online "by similarity in shape, colour, style and object type." The engineering team tested several encoders and reported "DINOv2 performed best across all areas" on resemblance, semantic similarity and usefulness; processing their full collection under the current unoptimised workflow takes about 80 days and produces a 25-million-point index.</p>
+  <p>This is a production-scale precedent for the exact image-in/similar-images-out mechanic we're following, and it gives real cost and scale numbers against open questions we're carrying about encoder choice and index size.</p>
+  <a class="source-button" href="https://www.rijksmuseum.nl/en/press/press-releases/the-rijksmuseum-in-2025">Read the source →</a>
+</article>
 
-<p class="headline"><strong>3. A peer-reviewed paper accuses architect Patrik Schumacher's "The Autopoiesis of Architecture" of using ambiguity about a biological term to flatter the author, not inform the reader — and no, it was never retracted.</strong></p>
-<p>The paper traces the concept of autopoiesis from biologists Humberto Maturana and Francisco Varela, through sociologist Niklas Luhmann's borrowing of it, into Schumacher's two-volume architectural theory, and tests three of his passages against the original idea. Its conclusion, word for word: Schumacher's ambiguities "serve to achieve merits that, in many cases, seem to benefit the author rather than his readers." A retraction notice appeared to be present on the journal's page during our check; it turned out to be an inert site-wide template, not an actual retraction, confirmed independently against the publisher's own indexing record. It's a dated extension of an argument we've tracked before — that the same biological term keeps getting stretched past what it originally meant as it moves from biology into sociology and now into architecture.</p>
-<a class="btn" href="https://journal.hep.com.cn/foar/EN/10.1016/j.foar.2024.12.005">Read the source →</a>
+<article class="item">
+  <p class="headline">A paper headed for the ALIFE 2026 proceedings argues complex plasmas satisfy every formal test for "minimal physical autonomy," with no heredity at all.</p>
+  <p>Using autonomy criteria built on "sustained free-energy throughput, organizational closure," the authors conclude plasmas "satisfy every admissibility condition for minimal physical autonomy... while carrying none of the informational heredity that open-ended evolution requires."</p>
+  <p>It sharpens how literally we should read our own talk of a perceiving system against what the autonomy literature actually requires to call something autonomous — single-source, but directly on point.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2607.09747">Read the source →</a>
+</article>
 
-<hr>
+<hr class="divider">
 
-<p class="headline"><strong>4. The largest meta-analysis yet on embodied learning — 52 studies, 442 effect sizes — finds it really does beat non-embodied vocabulary learning.</strong></p>
-<p>The pooled results favor embodied learning in both between-subject (effect size 0.65) and within-subject (0.27) study designs, and the one factor that held up consistently was whether the physical movement actually matched the meaning being taught. The researchers checked for publication bias, found some, and said so plainly — the kind of honest caveat that makes a positive result worth trusting rather than dismissing. For anyone building on the idea that physical, non-verbal engagement with a concept teaches it better than words alone, this is a large, carefully-reported counterweight to claims that embodiment effects are inconsistent.</p>
-<a class="btn" href="https://link.springer.com/article/10.1007/s10648-026-10194-9">Read the source →</a>
+<h2 class="section-title">Yesterday's deep-dive</h2>
 
-<hr>
+<div class="dossier-box">
+  <p>A full-text read of the paper behind yesterday's top item — toddler-cry AI decoders tested against the biologist Jakob von Uexküll's century-old idea of an animal's own perceptual world, or "Umwelt" — found it's a two-page journal Correspondence, not a full research article, with no stated sample size beyond "our ultra-simple dataset with minimal variance." The paper's own Umwelt sentence is one closing line in scare quotes with no citation of Uexküll's work at all, and the press office covering it had actually cut the word, so the original headline restored something real but thin.</p>
+  <p>A real but non-fatal technical confound turned up in the released audio data (a recording-quality mismatch between two of the four call categories), and the senior author chairs the judging panel of the $10 million prize the paper's own early reception quietly touches, with no competing-interest disclosure on record. Net reading: weak evidence either way for the idea that a deeper understanding of visual or acoustic "quality" has to come before any kind of similarity search is worth offering — other evidence we've gathered on the image side cuts harder, in both directions.</p>
+</div>
 
-<p class="headline"><strong>5. A semiotician makes the direct theoretical case against treating an animal signal — or, by extension, an image — as flat, codifiable data.</strong></p>
-<p>The paper argues that current AI approaches "reduce animal semiosis to its external form," flattening a signal's situated, contextual meaning into "abstract algorithmic encoding, devoid of pragmatic context," and proposes a framework it calls Generative Zoosemiotics to insist that communication between species can't be reduced to simple symbolic translation. It's the same reduction any system risks making when it reaches for ready-made similarity matching before it actually understands what a signal or an image means to the being that made or perceived it — direct theoretical backing for being cautious about exactly that shortcut.</p>
-<a class="btn" href="https://reference-global.com/article/10.2478/lf-2025-0021">Read the source →</a>
+<hr class="divider">
 
-<hr>
+<h2 class="section-title">Needs your answer</h2>
 
-<h2>Yesterday's deep dive</h2>
+<div class="questions-box">
+  <p class="count">1 open question this run.</p>
+  <p>Whether our ongoing research into Jakob von Uexküll's Umwelt should extend into philosophical writing on machine perception — the idea of an AI model having its own "Umwelt," or perceptual world — alongside the existing work on Uexküll's own biology and its scholarship.</p>
+  <a class="cta-button" href="https://github.com/sideri-dev/sideri-research/edit/main/QUESTIONS.md">Answer on GitHub →</a>
+</div>
 
-<p>A deep dive re-read the research paper behind yesterday's lead story and found the headline didn't survive the paper's own body: the small model that appeared to win on production drawings was actually trained for the task rather than running frozen on raw biological wiring, and the "scan noise" it was tested against turned out to be a synthetic rendering shift, not a real scan. The reported win also ran only once, with no repeated trials, and reversed under a different masking method the paper itself tested elsewhere. The paper's own follow-up tests show the real advantage belongs to a much simpler statistical sampling method with no biological wiring behind it at all, beating the fancier model on every split tested. It isn't something we could use as-is — it has no retrieval or image-matching experiment in it anywhere — but it does hand us the first solid number for comparing modern image encoders on line-art and architectural drawings specifically.</p>
-
-<hr>
-
-<footer>
-<a class="btn" href="https://github.com/sideri-dev/sideri-research/blob/main/BRIEF.md">Read the full version →</a>
+<footer class="page-foot">
+  <a class="cta-button" href="https://github.com/sideri-dev/sideri-research/blob/main/BRIEF.md">Read the full version →</a>
 </footer>
 
+</main>
 </body>
 </html>
