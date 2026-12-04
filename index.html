@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Brief — 2026-12-03</title>
+<title>Research Brief — 2026-12-04</title>
 <style>
   :root {
     --bg: #faf9f6;
@@ -92,11 +92,14 @@
     border-top: 1px solid var(--border);
     margin: 2.5rem 0;
   }
-  .dossier-box, .questions-box {
+  .dossier-box, .questions-box, .week-box {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 0.8rem;
     padding: 1.25rem 1.5rem;
+  }
+  .week-box + .week-box {
+    margin-top: 1.25rem;
   }
   .questions-box p.count {
     color: var(--muted);
@@ -113,45 +116,45 @@
 <main>
 
 <header class="page-head">
-  <div class="date">December 3, 2026</div>
-  <div class="readtime">~6 minute read</div>
+  <div class="date">December 4, 2026</div>
+  <div class="readtime">~7 minute read</div>
 </header>
 
 <h2 class="section-title">Today</h2>
 
 <article class="item">
-  <p class="headline">The US National Endowment for the Humanities reopened its Collections Stewardship grant program, with a second deadline twelve days out — December 15, 2026.</p>
-  <p>It funds digitizing, cataloguing, conservation assessment and storage work for humanities collections, up to $350,000 per institution or $500,000 per consortium.</p>
-  <p>That's a hard, government-set number on what a US institutional buyer will actually spend per project on exactly this kind of archiving work — useful as a durable reference figure, not a one-off grant announcement.</p>
-  <a class="source-button" href="https://www.neh.gov/program/collections-stewardship">Read the source →</a>
+  <p class="headline">A CVPR 2026 paper fine-tunes diffusion features to fix sketch-to-texture matching, and in the process confirms that a popular general-purpose vision encoder (DINOv2) is a weak baseline for it.</p>
+  <p>The authors extend a benchmark and post hard numeric gains over prior methods on matching sketches to photos; buried in their own related-work section is the line that settles an open question for us — zero-shot encoders including DINOv2 "demonstrate suboptimal performance due to significant representation gaps" on exactly this material.</p>
+  <p>That's a primary-source answer, with numbers, to which image encoder family actually handles sketches and line drawings — directly relevant to an encoder-choice question we're carrying in our own label-free search work.</p>
+  <a class="source-button" href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_When_Lines_Meet_Textures_Spatial-Frequency_Aligned_Diffusion_Features_for_Cross-Sparsity_CVPR_2026_paper.html">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">DigiCert added C2PA content-authenticity signing to its Device Trust Manager, letting camera, scanner and CCTV manufacturers sign footage "from the moment it is captured."</p>
-  <p>It's the second independent vendor move we've tracked on capture-time cryptographic signing, after Apple's own shipped feature — the same chain-of-trust-from-the-sensor pitch, aimed at any imaging-device maker, and reported independently in Japan by Monoist rather than only syndicated from DigiCert's own release.</p>
-  <p>The pattern keeps strengthening: a captured record's authenticity is increasingly asserted at the point of capture, not reconstructed afterward.</p>
-  <a class="source-button" href="https://www.digicert.com/blog/why-content-authenticity-has-to-begin-at-the-point-of-capture">Read the source →</a>
+  <p class="headline">A philosophy-of-science paper argues enactivism — the theory that cognition is inseparable from a body acting in its environment — "sits uneasily" with Popper, Kuhn and Hempel's standards for what counts as a science.</p>
+  <p>It scores better under the looser Lakatos framework, concluding enactivism "might count as a science, albeit only with diluted epistemic authority."</p>
+  <p>A genuine outside challenge to how far we can lean on enactivist vocabulary as settled science, rather than a live, contested research program, when we describe how our own system perceives.</p>
+  <a class="source-button" href="https://doi.org/10.1177/10597123261429002">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">The Salvador Dalí Foundation committed €1.2 million over three years to turn 118,000 documents and roughly 600,000 planned captures into a searchable "intelligent archive" of Dalí's creative process.</p>
-  <p>Partners Foto Gasull, Nubilum and ArtyPlan are doing the capture and processing; the project began in October 2025 and is expected to finish in 2028.</p>
-  <p>It's the closest real precedent we've found for an artist estate funding, at a named and costed scale, exactly the kind of process archive we're watching for designers and artists — single-source, but concrete.</p>
-  <a class="source-button" href="https://artdaily.com/news/195510/Salvador-Dal--s-legacy-to-become--intelligent-archive--through-advanced-AI-tools">Read the source →</a>
+  <p class="headline">A new framework in Trends in Cognitive Sciences argues animals don't share one perceptual timescale, building directly on biologist Jakob von Uexküll's century-old idea of each creature's own "Umwelt," or self-world.</p>
+  <p>The authors name five distinct ways a creature's perception is organized in time — synchronization, revision, attention, persistence, stability — and show that a single simple measurement of visual-flicker sensitivity says nothing about how any animal, humans included, actually organizes perceptual time.</p>
+  <p>It extends the Umwelt idea into the time dimension: a claim that a maker's own taste shows up consistently across different things they've made can't assume one shared clock across people, let alone between a person and a machine doing the perceiving.</p>
+  <a class="source-button" href="https://doi.org/10.1016/j.tics.2026.05.002">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A CVPR 2026 paper names and measures the specific failure mode that collapses sketch-based image search: ambiguity.</p>
-  <p>A sketch is sparse enough that one line drawing can map to many plausible images, and the authors show this ambiguity alone — not a weak encoder — is what causes "performance collapse" in existing zero-shot sketch retrieval methods; they propose a new scoring and matching method (AmbiScore, DisAmb) to address it.</p>
-  <p>This tests exactly the sketch and line-drawing material our own label-free search work is weighing, and bears directly on an open question we're carrying about encoder choice.</p>
-  <a class="source-button" href="https://cvpr.thecvf.com/virtual/2026/poster/39560">Read the source →</a>
+  <p class="headline">The digital-preservation community's own third survey on file-integrity checking (2017, 2021, 2025) finds 94% of 89 responding institutions now do it, and a quarter have never actually hit an integrity error.</p>
+  <p>Where failures do occur, the most common are corrupted bit streams or interrupted network transfers — ordinary storage and network failures, not exotic ones.</p>
+  <p>A real, quantified benchmark for how seriously the archiving field takes keeping files intact over time, and how often that actually goes wrong.</p>
+  <a class="source-button" href="https://ndsa.org/2026/04/30/2025-ndsa-fixity-survey-report-published.html">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A Mexico City museum devoted an entire exhibition to a designer's "unreleased prototypes and abandoned concept models" rather than his finished work.</p>
-  <p>"Mockups Before Fuckups" at the Museo Franz Mayer surveys 15 years of Monterrey studio JDE, run by industrial designer Jorge Diego Etienne, opening the archive itself — preliminary sketches, scale models, working prototypes, material experiments — as the show's whole premise, through February 2027.</p>
-  <p>It's reported by designboom, independently corroborated by designwanted.com and Time Out Mexico, and it's a clean, dated instance of the in-between-state archiving material we keep tracking.</p>
-  <a class="source-button" href="https://www.designboom.com/design/jorge-diego-etienne-15-years-design-prototypes-mexico-city-museo-franz-mayer-mockups-before-fuckups/">Read the source →</a>
+  <p class="headline">A nationally designated ancient burial mound's decorated stone chamber collapsed in this year's Kumamoto earthquake, and the city says the damage is now too severe to survey the interior decoration in detail.</p>
+  <p>This is Kamao Kofun in Kumamoto City — a fully, nationally protected site, not an undesignated building losing out on paper. The physical record itself may simply be gone before anyone can document what was there.</p>
+  <p>A stark instance of a pattern we keep tracking: documentation has a window, and a disaster doesn't wait for a building's protection status to decide when that window closes.</p>
+  <a class="source-button" href="https://kumanichi.com/articles/2042331">Read the source →</a>
 </article>
 
 <hr class="divider">
@@ -159,8 +162,8 @@
 <h2 class="section-title">Yesterday's deep-dive</h2>
 
 <div class="dossier-box">
-  <p>A full-text read of Getty Images' Chapter 11 filing found the plan is proposed, not confirmed — the combined hearing is set for December 15, 2026, with an outside effective date of January 4, 2027, and confirmation is contested. The company's own filing blames a SPAC-warrant judgment, a failed merger and legacy debt, not generative AI, even as its editorial-licensing revenue rose while its creative-licensing revenue fell.</p>
-  <p>The image archive itself is never named or specifically protected anywhere in the plan — it simply passes inside "all property in each Estate," while the trademark alone gets its own bespoke covenant, because a third party holds an option on it. The photographers and contributors whose work fills the archive weren't a voting class and are paid in full only because of how the sponsors' deal happens to be structured; in the plan's own liquidation branch, the same claims recover zero, and the only asset with named buyers at that point is the physical archive. Earlier failures in the same industry suggest what actually decides whether a contributor gets their work back is possession and the ability to get the files out, not who holds title — evidence for keeping a record in the hands of whoever actually holds it, not just whoever is named as owning it.</p>
+  <p>A full-primary read of a US federal grant programme's own notice found its headline $350,000 figure is real but is only the ceiling of the middle of three funding tiers, running from a $50,000 floor to a $500,000 top — and, more importantly, the programme has never actually paid out a single award under its own federal listing; the first round's results aren't due until this month.</p>
+  <p>The agency's own next-year budget proposes eliminating it entirely, and the government funding keeping it running expires four days before this round's deadline. What held up under scrutiny was the general shape rather than the headline number: a $10,000-per-item equipment line, nonprofit-only eligibility, and no capture standard actually required — "national standards" is scored, not mandated. Nothing in this programme, or the other funders checked alongside it, pays for the in-progress work of a living maker; it is squarely finished-collection money, not money for work still being made.</p>
 </div>
 
 <hr class="divider">
@@ -168,10 +171,26 @@
 <h2 class="section-title">Needs your answer</h2>
 
 <div class="questions-box">
-  <p class="count">2 open questions this run.</p>
-  <p>Whether research into animal perception theory (the biologist Jakob von Uexküll's idea of an "Umwelt," or self-world) should extend into writing about machine perception — the idea that an AI model might have its own Umwelt — alongside the existing work on the biology itself.</p>
-  <p>Whether a design-and-architecture publication, outside our usual small set of trusted outlets but independently corroborated by two other publications on today's story, should count as a trusted source going forward.</p>
+  <p class="count">2 open questions.</p>
+  <p>Whether research into animal perception theory (biologist Jakob von Uexküll's idea of an "Umwelt," or self-world) should extend into writing about machine perception — the idea that an AI model might have its own Umwelt — alongside the existing work on the biology itself.</p>
+  <p>Whether a design-and-architecture publication, outside our usual small set of trusted outlets but independently corroborated by two other publications on a recent story, should count as a trusted source going forward.</p>
   <a class="cta-button" href="https://github.com/sideri-dev/sideri-research/edit/main/QUESTIONS.md">Answer on GitHub →</a>
+</div>
+
+<hr class="divider">
+
+<h2 class="section-title">This week</h2>
+
+<div class="week-box">
+  <p><strong>Measured similarity keeps misaligning with what a receiver actually means, from four independent directions</strong> — animal-communication research, semiotic theory, a commercial visual-search product that had to bolt structured metadata back onto its similarity engine, and this week's reading of early sign-theory scholarship. Our own decision to hold off on similarity search got its first week of real multi-domain support, though the single strongest-looking item turned out thinner on a close read than its headline suggested.</p>
+</div>
+
+<div class="week-box">
+  <p><strong>Production label-free visual search at a major search company, a major social platform and a national museum all converge on the same ordinary architecture</strong> — compute the vectors once up front, rank by image alone first, add other metadata after. But every published quality number behind that architecture failed a close read this week. The number our own material (sketches, line drawings, architectural sheets) actually needs still exists nowhere but a test we'd have to run ourselves.</p>
+</div>
+
+<div class="week-box">
+  <p><strong>Demand for preserving the unfinished, in-between state of a maker's work is now visible across three countries and three museum acquisitions this week alone</strong> — but every priced funding instrument found so far buys custody of a finished collection, never the in-progress work of a living maker. The one real "creative process" funder acts only after the maker has died. That gap, between real demand and no purchase mechanism for it, is worth sitting with.</p>
 </div>
 
 <footer class="page-foot">
