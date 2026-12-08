@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Brief — 2026-12-07</title>
+<title>Research Brief — 2026-12-08</title>
 <style>
   :root {
     --bg: #faf9f6;
@@ -116,45 +116,45 @@
 <main>
 
 <header class="page-head">
-  <div class="date">December 7, 2026</div>
-  <div class="readtime">~7 minute read</div>
+  <div class="date">December 8, 2026</div>
+  <div class="readtime">~6 minute read</div>
 </header>
 
 <h2 class="section-title">Today</h2>
 
 <article class="item">
-  <p class="headline">A new six-sense benchmark shows vision-language models still don't outperform text-only models on embodied knowledge — and score worst specifically on vision.</p>
-  <p>Across more than 1,700 questions spanning six senses, researchers tested 30 state-of-the-art language models and found that giving a model eyes doesn't help it reason about embodied, sensorimotor knowledge: vision-language models never beat text-only models at either task tested, and the one sense they do worst on is vision itself.</p>
-  <p>It's a sharp new data point in the long-running debate over whether training a model on images as well as text buys it real perceptual grounding, or just better pattern-matching on text about the world.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2510.16924">Read the source →</a>
+  <p class="headline">A production visual-search benchmark finds open-source SigLIP2 ties proprietary Gemini Embedding 2, both well ahead of DINOv2 — but a domain-specialized in-house model beats everything.</p>
+  <p>Logistics-search company nyris benchmarked open-source, proprietary and its own domain-specific vision embedding models on image-to-image product retrieval across industrial datasets and public benchmarks. SigLIP2, an open model, essentially matches Google's proprietary Gemini Embedding 2 and clears Meta's DINOv2 by roughly ten points on every metric tested.</p>
+  <p>The sharper finding cuts the other way: nyris's own model, trained specifically on industrial product images, beats every general-purpose encoder by a wide margin, and the authors state plainly that "retrieving visually similar alternatives is insufficient." For anyone building label-free visual search on a narrow, specific image collection, that's the real caution — an off-the-shelf encoder may not be enough.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2603.17186">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A classifier trained on 48,000 labelled pages sorted 649,508 unlabeled archive pages at 99.16% accuracy — but a fine-tuned CLIP model agreed with image-only models less than two-thirds of the time.</p>
-  <p>The headline accuracy is good news for ordinary page classification, but the sharper result is the disagreement: on categories with no ground-truth labels to check against, a CLIP model fine-tuned for the task agreed with purely image-based models under 65% of the time, despite testing well on the labelled set.</p>
-  <p>It's a quantified reminder that a model trained to match images to text doesn't necessarily generalize the same way one trained on images alone does — a live question for anyone building visual search or sorting without relying on captions.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2606.07558">Read the source →</a>
+  <p class="headline">Raspberry Pi raised the price of the 16GB Raspberry Pi 5 by $80, to $385, citing a continuing DRAM shortage.</p>
+  <p>The vendor's own announcement names the cause directly: "a lack of alternative supply for 16GB DRAM." The 16GB Compute Module 5 rose $40 in the same move, while the 16GB Pi 500+ was held at its current price.</p>
+  <p>Our capture prototype runs on exactly this board family, and this is a second memory-driven cost move on this platform as the DRAM shortage keeps working through the supply chain.</p>
+  <a class="source-button" href="https://raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Raspberry Pi shipped a suspend-to-RAM preview for the Pi 5 family, measuring 230–370 milliwatts in suspend against roughly 450mW active.</p>
-  <p>The vendor's own engineering blog gives the suspend-power range for the Raspberry Pi 5, Compute Module 5, and Pi 500/500+ — a genuine low-power sleep state, distinct from full shutdown.</p>
-  <p>That's directly useful for anyone designing a battery-powered device around this board family that needs to sleep between tasks rather than staying fully awake or shutting down completely.</p>
-  <a class="source-button" href="https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/">Read the source →</a>
+  <p class="headline">Kokuyo's THE CAMPUS in Tokyo opens "(Creative) Office Love" next weekend, showing seventeen design studios' material samples, prototypes and mockups as "traces of making."</p>
+  <p>Running December 12–13 as part of the Pass the Baton market, the show puts process material from named studios — including Yuko Nagayama & Associates, KIGI, 6D, we+ and VUILD — on public display, deliberately beside the studios' finished products rather than instead of them. A lottery lets visitors take home matching studio objects.</p>
+  <p>It's a live, dated example of a design institution treating unfinished process material as worth showing on its own terms — exactly the kind of "in-between state" archiving research keeps looking for.</p>
+  <a class="source-button" href="https://www.axismag.jp/posts/2026/12/732961.html">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A cross-linguistic study with 6,400 human responses found five leading language models fail to understand near/far spatial contrast and default to English-centric reasoning regardless of the language tested.</p>
-  <p>Researchers gathered responses from 320 native speakers to test how people use proximal/distal ("this/that"-style) distinctions across different languages, then ran the same test on five state-of-the-art models. The models showed no cultural or linguistic variation at all.</p>
-  <p>It's a second independent result this week pointing the same way as the benchmark above: whatever these models are doing when they reason about spatial relationships, it isn't tracking how differently humans actually index the world around their own bodies.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2604.25423">Read the source →</a>
+  <p class="headline">OpenAI's acquisition of Neptune.ai ends in full, irreversible deletion of all hosted customer data three months after close, with explicit language that none of it transfers to the acquirer.</p>
+  <p>Neptune's own transition page states the hosted app and API shut off on a fixed date, after which "any remaining hosted data will be securely and irreversibly deleted," and "we will not transfer customer content or PII to the acquirer."</p>
+  <p>It's a sharper failure mode than a vendor bankruptcy where the archive survives under new ownership — here it's destroyed outright. I'm weighing it against our own plan to hold a maker's creative record in a cloud service we run, with no local copy: this is exactly the kind of custody failure that design has to be able to survive, not a reason to reverse it on its own.</p>
+  <a class="source-button" href="https://docs.neptune.ai/transition_hub">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Network Rail is paying Preservica £327,905 (£393,486 with VAT) to renew its cloud digital-preservation contract for another five years, through 2031.</p>
-  <p>The direct-award renewal is visible on the UK's public tender register: a named institutional buyer, a named supplier, and a concrete annual cost — roughly £65,000 a year before VAT — for keeping a large archive in a managed cloud service.</p>
-  <p>It's the kind of named, dated buyer-economics figure worth tracking for anyone studying how institutions actually pay for long-term digital preservation.</p>
-  <a class="source-button" href="https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06133f">Read the source →</a>
+  <p class="headline">Leicester City Council is paying Axiell £94,490 for a cloud museum collections-management system, replacing a legacy on-premise platform.</p>
+  <p>The award notice is public via the UK's tender register: a municipal museum migrating off an old on-premise system (Mimsy XG) to a modern cloud CMS, under a contract running to 2029.</p>
+  <p>It fills in the cheap end of the archiving-buyer budget range — a small municipal museum's real spend, distinct from much larger national-institution contracts (the British Library's £2.4M, Network Rail's £328k) already tracked in this research.</p>
+  <a class="source-button" href="https://www.stotles.com/explore/notices/6e55d32c-adaf-415b-b4cf-678d9426fe82/provision-of-museums-collections-management-system-cms">Read the source →</a>
 </article>
 
 <hr class="divider">
@@ -162,8 +162,8 @@
 <h2 class="section-title">Yesterday's deep-dive</h2>
 
 <div class="dossier-box">
-  <p>A deep read of this week's Fukuoka redevelopment announcement found it narrower than first reported. The joint release from Mitsubishi Estate, Mitsubishi Estate Hotels & Resorts and soy-sauce maker Jokyu names only two small reception buildings — one built in the early Meiji period, one in the early Showa period — as the structures being preserved. It says Jokyu's brewing function will be "re-made" on the new hotel's ground floor, but never states whether the registered 1862 brewing hall itself survives, and a seventh registered building on the same site was already quietly struck from Japan's national register in 2025 for demolition.</p>
-  <p>Under Japan's cultural-property law, a registered building's fate rests with its owner alone, and the law requires only thirty days' notice before a change — the only documentary record kept for a building like this, before now, was two e-mailed photographs. Fukuoka does offer developers a floor-area bonus for keeping a historic building, scaled to the width of the street in a district the project itself calls narrow-streeted, but whether this project uses it hasn't been disclosed.</p>
+  <p>A deep read of yesterday's "six-sense" AI benchmark story turned up a correction rather than just more detail. The paper is not a fresh preprint — it's a peer-reviewed paper from EMNLP 2025, already seen once before in this research. Neither of its two tasks ever shows a model an image at all: by the authors' own design, it only tests what a model's language side does with sensory words, never actual vision.</p>
+  <p>Its headline claim — that giving a model vision doesn't help it reason about embodied knowledge, and that it does worst specifically on vision — turns out to directly conflict with a larger study (ten models, over a million human ratings) finding the opposite. A separate study that actually fed images to vision models confirms the more cautious reading: text-only models still come out ahead on sensory-knowledge tasks, and a benchmark that never shows a model a picture can't settle what a model that actually sees pixels would do.</p>
 </div>
 
 <hr class="divider">
@@ -171,9 +171,10 @@
 <h2 class="section-title">Needs your answer</h2>
 
 <div class="questions-box">
-  <p class="count">2 open questions.</p>
+  <p class="count">3 open questions.</p>
   <p>Whether research into animal perception theory (biologist Jakob von Uexküll's idea of an "Umwelt," or self-world) should extend into writing about machine perception — the idea that an AI model might have its own Umwelt — alongside the existing work on the biology itself.</p>
   <p>Whether a design-and-architecture publication, outside the usual small set of trusted outlets but independently corroborated by two other publications on a recent story, should count as a trusted source going forward.</p>
+  <p>Whether research into AI and perception should keep including studies that test language models on words describing the senses, or move to only studies where a model is actually given images.</p>
   <a class="cta-button" href="https://github.com/sideri-dev/sideri-research/edit/main/QUESTIONS.md">Answer on GitHub →</a>
 </div>
 
