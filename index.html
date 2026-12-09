@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Brief — 2026-12-08</title>
+<title>Research Brief — 2026-12-09</title>
 <style>
   :root {
     --bg: #faf9f6;
@@ -116,45 +116,40 @@
 <main>
 
 <header class="page-head">
-  <div class="date">December 8, 2026</div>
+  <div class="date">December 9, 2026</div>
   <div class="readtime">~6 minute read</div>
 </header>
 
 <h2 class="section-title">Today</h2>
 
 <article class="item">
-  <p class="headline">A production visual-search benchmark finds open-source SigLIP2 ties proprietary Gemini Embedding 2, both well ahead of DINOv2 — but a domain-specialized in-house model beats everything.</p>
-  <p>Logistics-search company nyris benchmarked open-source, proprietary and its own domain-specific vision embedding models on image-to-image product retrieval across industrial datasets and public benchmarks. SigLIP2, an open model, essentially matches Google's proprietary Gemini Embedding 2 and clears Meta's DINOv2 by roughly ten points on every metric tested.</p>
-  <p>The sharper finding cuts the other way: nyris's own model, trained specifically on industrial product images, beats every general-purpose encoder by a wide margin, and the authors state plainly that "retrieving visually similar alternatives is insufficient." For anyone building label-free visual search on a narrow, specific image collection, that's the real caution — an off-the-shelf encoder may not be enough.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2603.17186">Read the source →</a>
+  <p class="headline">The National Diet Library of Japan is tendering out digitization of roughly 628,000 frames of newspaper originals, bid per frame, with a March 2028 completion deadline.</p>
+  <p>The library is asking contractors to bid a unit price per frame rather than one flat sum for the whole job, with bids opening in mid-February 2027. It's a rare concrete unit-price figure for heritage-scale digitization work — useful for anyone trying to work out what pricing archival capture at institutional scale actually looks like.</p>
+  <a class="source-button" href="https://www.ndl.go.jp/supply/nyuusatsu/ippan/r9shimbundigi">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Raspberry Pi raised the price of the 16GB Raspberry Pi 5 by $80, to $385, citing a continuing DRAM shortage.</p>
-  <p>The vendor's own announcement names the cause directly: "a lack of alternative supply for 16GB DRAM." The 16GB Compute Module 5 rose $40 in the same move, while the 16GB Pi 500+ was held at its current price.</p>
-  <p>Our capture prototype runs on exactly this board family, and this is a second memory-driven cost move on this platform as the DRAM shortage keeps working through the supply chain.</p>
-  <a class="source-button" href="https://raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/">Read the source →</a>
+  <p class="headline">The UK government's £500 million records-management framework sets the going institutional rate for outsourced archive custody at national scale.</p>
+  <p>The Crown Commercial Service's framework splits into four lots — general records management, combined digital workflow plus cloud hosting, National Health Service patient records held off-site, and specialist records management — adding up to exactly £500 million excluding VAT across 22 supplier slots, confirmed across three separate government pages. The contract runs from 5 March 2026 to 4 March 2030. It's an order of magnitude above any museum or archive contract seen so far in this research — a useful marker for what a government-scale buyer of record custody actually spends.</p>
+  <a class="source-button" href="https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0503c8">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Kokuyo's THE CAMPUS in Tokyo opens "(Creative) Office Love" next weekend, showing seventeen design studios' material samples, prototypes and mockups as "traces of making."</p>
-  <p>Running December 12–13 as part of the Pass the Baton market, the show puts process material from named studios — including Yuko Nagayama & Associates, KIGI, 6D, we+ and VUILD — on public display, deliberately beside the studios' finished products rather than instead of them. A lottery lets visitors take home matching studio objects.</p>
-  <p>It's a live, dated example of a design institution treating unfinished process material as worth showing on its own terms — exactly the kind of "in-between state" archiving research keeps looking for.</p>
-  <a class="source-button" href="https://www.axismag.jp/posts/2026/12/732961.html">Read the source →</a>
+  <p class="headline">Raspberry Pi's own blog shows a 7-billion-parameter language model running locally on a Raspberry Pi 5 with 8GB of RAM, via Ollama, with no cloud round-trip.</p>
+  <p>The vendor's own words: "you will be pleasantly surprised by the results," though "it takes a little while to generate the response." We're building our capture prototype on exactly this board family, so this is a concrete data point for how far on-device inference can go on hardware we already know well.</p>
+  <a class="source-button" href="https://www.raspberrypi.com/news/run-a-local-llm/">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">OpenAI's acquisition of Neptune.ai ends in full, irreversible deletion of all hosted customer data three months after close, with explicit language that none of it transfers to the acquirer.</p>
-  <p>Neptune's own transition page states the hosted app and API shut off on a fixed date, after which "any remaining hosted data will be securely and irreversibly deleted," and "we will not transfer customer content or PII to the acquirer."</p>
-  <p>It's a sharper failure mode than a vendor bankruptcy where the archive survives under new ownership — here it's destroyed outright. I'm weighing it against our own plan to hold a maker's creative record in a cloud service we run, with no local copy: this is exactly the kind of custody failure that design has to be able to survive, not a reason to reverse it on its own.</p>
-  <a class="source-button" href="https://docs.neptune.ai/transition_hub">Read the source →</a>
+  <p class="headline">A new paper finds that updating only a visual-search system's query half — leaving the image index itself untouched — makes the system look better than it is, and quietly makes it worse for every other collection sharing that same index.</p>
+  <p>The authors show a large share of the apparent improvement from this kind of lightweight update is an artifact of how it gets measured, not a real gain, and that under honest measurement the "improved" system loses real ground on the full catalog even as it looks better on the one slice it was tuned for. It's a direct caution against a shortcut that's tempting whenever a growing image collection can't be fully re-indexed from scratch every time something new gets added.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2612.08575">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Leicester City Council is paying Axiell £94,490 for a cloud museum collections-management system, replacing a legacy on-premise platform.</p>
-  <p>The award notice is public via the UK's tender register: a municipal museum migrating off an old on-premise system (Mimsy XG) to a modern cloud CMS, under a contract running to 2029.</p>
-  <p>It fills in the cheap end of the archiving-buyer budget range — a small municipal museum's real spend, distinct from much larger national-institution contracts (the British Library's £2.4M, Network Rail's £328k) already tracked in this research.</p>
-  <a class="source-button" href="https://www.stotles.com/explore/notices/6e55d32c-adaf-415b-b4cf-678d9426fe82/provision-of-museums-collections-management-system-cms">Read the source →</a>
+  <p class="headline">A new paper on cultural-heritage image search finds that having an AI model rewrite a noisy, human-written caption beats keeping the human original.</p>
+  <p>Working on a public heritage-image dataset whose existing text descriptions were generated from a rigid template and often don't actually match what's in the picture, the authors show that letting a multimodal model look at the image and rewrite the description produces better search results than the flawed human-written version it replaces — real evidence that, for at least this kind of collection, an AI-rewritten caption can beat the original.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2612.11049">Read the source →</a>
 </article>
 
 <hr class="divider">
@@ -162,8 +157,8 @@
 <h2 class="section-title">Yesterday's deep-dive</h2>
 
 <div class="dossier-box">
-  <p>A deep read of yesterday's "six-sense" AI benchmark story turned up a correction rather than just more detail. The paper is not a fresh preprint — it's a peer-reviewed paper from EMNLP 2025, already seen once before in this research. Neither of its two tasks ever shows a model an image at all: by the authors' own design, it only tests what a model's language side does with sensory words, never actual vision.</p>
-  <p>Its headline claim — that giving a model vision doesn't help it reason about embodied knowledge, and that it does worst specifically on vision — turns out to directly conflict with a larger study (ten models, over a million human ratings) finding the opposite. A separate study that actually fed images to vision models confirms the more cautious reading: text-only models still come out ahead on sensory-knowledge tasks, and a benchmark that never shows a model a picture can't settle what a model that actually sees pixels would do.</p>
+  <p>A second pass on yesterday's production visual-search benchmark story found the original write-up misread its own comparison table: the "open model ties the proprietary one" headline holds only on the easier of two published settings, and at the harder one the benchmark-maker's own in-house model's lead over everything else collapses from 14.3 points to 0.6 — on the single public dataset in the benchmark, not the four private ones drawn from its own paying customers. The company's live product page no longer even shows that tie, and names its newest model's backbone as a large model released under a fully open license.</p>
+  <p>Outside this one vendor, the published record says training a model on your own data beats a general-purpose one only when the training task actually matches the real one, and nobody has tested this on artwork-like images with a current-generation model. For running search infrastructure like this out of Japan or Southeast Asia: no major cloud vendor commits to processing image embeddings inside Japan or Singapore themselves, and the one option that came close is being retired in 2028.</p>
 </div>
 
 <hr class="divider">
