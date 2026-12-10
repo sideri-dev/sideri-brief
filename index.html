@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Brief — 2026-12-09</title>
+<title>Research Brief — 2026-12-10</title>
 <style>
   :root {
     --bg: #faf9f6;
@@ -92,14 +92,18 @@
     border-top: 1px solid var(--border);
     margin: 2.5rem 0;
   }
-  .dossier-box, .questions-box, .week-box {
+  .dossier-box, .questions-box, .notes-box {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 0.8rem;
     padding: 1.25rem 1.5rem;
   }
-  .week-box + .week-box {
-    margin-top: 1.25rem;
+  .notes-box ul {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+  .notes-box li {
+    margin-bottom: 0.6rem;
   }
   .questions-box p.count {
     color: var(--muted);
@@ -116,40 +120,40 @@
 <main>
 
 <header class="page-head">
-  <div class="date">December 9, 2026</div>
+  <div class="date">December 10, 2026</div>
   <div class="readtime">~6 minute read</div>
 </header>
 
 <h2 class="section-title">Today</h2>
 
 <article class="item">
-  <p class="headline">The National Diet Library of Japan is tendering out digitization of roughly 628,000 frames of newspaper originals, bid per frame, with a March 2028 completion deadline.</p>
-  <p>The library is asking contractors to bid a unit price per frame rather than one flat sum for the whole job, with bids opening in mid-February 2027. It's a rare concrete unit-price figure for heritage-scale digitization work — useful for anyone trying to work out what pricing archival capture at institutional scale actually looks like.</p>
-  <a class="source-button" href="https://www.ndl.go.jp/supply/nyuusatsu/ippan/r9shimbundigi">Read the source →</a>
+  <p class="headline">The C2PA authenticity standard's new 2.5 release adds post-quantum signing and extends its content-credential manifests to web archives and AI model files.</p>
+  <p>The standards body's own October 2026 release notes add FIPS 204 — the US National Institute of Standards and Technology's post-quantum signature scheme — as a signing option, plus new sections for embedding manifests into web-archive (WARC) files and for AI model formats (ONNX, SafeTensors) and Parquet data files. A manifest signed at the moment a photo or recording is captured is only as good as how long that signature stays verifiable against future computing power, so a post-quantum option matters for anyone relying on capture-time signing as proof of authenticity. The archival and model-file extensions also push the standard well past photography into general digital-record territory.</p>
+  <a class="source-button" href="https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">The UK government's £500 million records-management framework sets the going institutional rate for outsourced archive custody at national scale.</p>
-  <p>The Crown Commercial Service's framework splits into four lots — general records management, combined digital workflow plus cloud hosting, National Health Service patient records held off-site, and specialist records management — adding up to exactly £500 million excluding VAT across 22 supplier slots, confirmed across three separate government pages. The contract runs from 5 March 2026 to 4 March 2030. It's an order of magnitude above any museum or archive contract seen so far in this research — a useful marker for what a government-scale buyer of record custody actually spends.</p>
-  <a class="source-button" href="https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0503c8">Read the source →</a>
+  <p class="headline">A 2026 biosemiotics paper argues an invasive salmon population explosion in the North Atlantic is best explained by a loss of function, not an adaptive gain.</p>
+  <p>The author's own words: the population shift "is best explained as an Umwelt degeneracy, or a loss-of-function development" — a weakened homing instinct let the fish wander into new rivers where they happened to survive far better, rather than any new capability evolving. It's a rare, concrete 2026 case applying biologist Jakob von Uexküll's century-old concept of an "Umwelt" (an organism's own self-world of perception) to a real, named phenomenon, rather than restating the theory itself.</p>
+  <a class="source-button" href="https://doi.org/10.1007/s12304-026-09646-0">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">Raspberry Pi's own blog shows a 7-billion-parameter language model running locally on a Raspberry Pi 5 with 8GB of RAM, via Ollama, with no cloud round-trip.</p>
-  <p>The vendor's own words: "you will be pleasantly surprised by the results," though "it takes a little while to generate the response." We're building our capture prototype on exactly this board family, so this is a concrete data point for how far on-device inference can go on hardware we already know well.</p>
-  <a class="source-button" href="https://www.raspberrypi.com/news/run-a-local-llm/">Read the source →</a>
+  <p class="headline">A Harvard/Santa Fe Institute paper built lab-made cell-like structures from scratch, with no biological material at all, and its own authors call the result "autopoietic."</p>
+  <p>The "Phoenix" protocells are built purely from carbon chemistry — no biochemical compounds — yet show self-reproduction, light-seeking movement and a process shedding heritable variation. The authors' own words: "our autopoietic carbon-based systems produce polymer amphiphiles that self-assemble to boot-up dynamical vesicular protocells." It's a genuine test case for a long-standing objection in self-organization theory: the claim that nothing truly non-biological has ever been built from scratch and still counted as self-making in the formal sense philosopher and biologist Francisco Varela gave the word.</p>
+  <a class="source-button" href="https://doi.org/10.3390/life16071204">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A new paper finds that updating only a visual-search system's query half — leaving the image index itself untouched — makes the system look better than it is, and quietly makes it worse for every other collection sharing that same index.</p>
-  <p>The authors show a large share of the apparent improvement from this kind of lightweight update is an artifact of how it gets measured, not a real gain, and that under honest measurement the "improved" system loses real ground on the full catalog even as it looks better on the one slice it was tuned for. It's a direct caution against a shortcut that's tempting whenever a growing image collection can't be fully re-indexed from scratch every time something new gets added.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2612.08575">Read the source →</a>
+  <p class="headline">A new academic dataset and benchmark unifies sketch-to-photo and text-plus-image search under one framework, with both numbers published.</p>
+  <p>Called FIGROTD, it covers image-only and combined image-and-text search queries in a single training and test set, reporting accuracy figures on two established benchmarks. It's a fresh, citable reference point for the sketch-to-photo matching problem specifically, distinct from the broader production visual-search benchmarks already covered this month.</p>
+  <a class="source-button" href="https://arxiv.org/abs/2511.22247">Read the source →</a>
 </article>
 
 <article class="item">
-  <p class="headline">A new paper on cultural-heritage image search finds that having an AI model rewrite a noisy, human-written caption beats keeping the human original.</p>
-  <p>Working on a public heritage-image dataset whose existing text descriptions were generated from a rigid template and often don't actually match what's in the picture, the authors show that letting a multimodal model look at the image and rewrite the description produces better search results than the flawed human-written version it replaces — real evidence that, for at least this kind of collection, an AI-rewritten caption can beat the original.</p>
-  <a class="source-button" href="https://arxiv.org/abs/2612.11049">Read the source →</a>
+  <p class="headline">Francisco Varela's 1979 founding text on biological self-organization has been republished as a fully annotated edition, written by his own intellectual successors.</p>
+  <p>The new edition carries over 200 citations to current research and more than 220 margin annotations connecting the 46-year-old original to today's debates, with new introductory essays for each part. It gives researchers a primary, authoritative edition of a foundational text that had mostly been read only through secondary reproductions, curated by two of the field's leading current scholars.</p>
+  <a class="source-button" href="https://www.penguin.com.au/books/principles-of-biological-autonomy-a-new-annotated-edition-9780262551403">Read the source →</a>
 </article>
 
 <hr class="divider">
@@ -157,8 +161,7 @@
 <h2 class="section-title">Yesterday's deep-dive</h2>
 
 <div class="dossier-box">
-  <p>A second pass on yesterday's production visual-search benchmark story found the original write-up misread its own comparison table: the "open model ties the proprietary one" headline holds only on the easier of two published settings, and at the harder one the benchmark-maker's own in-house model's lead over everything else collapses from 14.3 points to 0.6 — on the single public dataset in the benchmark, not the four private ones drawn from its own paying customers. The company's live product page no longer even shows that tie, and names its newest model's backbone as a large model released under a fully open license.</p>
-  <p>Outside this one vendor, the published record says training a model on your own data beats a general-purpose one only when the training task actually matches the real one, and nobody has tested this on artwork-like images with a current-generation model. For running search infrastructure like this out of Japan or Southeast Asia: no major cloud vendor commits to processing image embeddings inside Japan or Singapore themselves, and the one option that came close is being retired in 2028.</p>
+  <p>A deep read of Japan's National Diet Library's newsprint-digitization tender found the original pickup had reached for the wrong price comparable: a per-frame rate already existed from the day before, and the real pattern across forty-plus of the library's own past awards is that price tracks source medium and page size, not contract type. Three assumptions in the original pickup didn't survive a closer read of the source documents: a standard newspaper page actually fits inside the library's "small" size category, most of the digitization money runs through supplementary budgets rather than the headline line item, and the one funder flagged as unusually favored has also won in open competition before. The library withholds its internal budget ceiling and win-rate on every contract of this type, so the true price floor stays unknown.</p>
 </div>
 
 <hr class="divider">
@@ -171,6 +174,18 @@
   <p>Whether a design-and-architecture publication, outside the usual small set of trusted outlets but independently corroborated by two other publications on a recent story, should count as a trusted source going forward.</p>
   <p>Whether research into AI and perception should keep including studies that test language models on words describing the senses, or move to only studies where a model is actually given images.</p>
   <a class="cta-button" href="https://github.com/sideri-dev/sideri-research/edit/main/QUESTIONS.md">Answer on GitHub →</a>
+</div>
+
+<hr class="divider">
+
+<h2 class="section-title">Run notes</h2>
+
+<div class="notes-box">
+  <ul>
+    <li>Four further items cleared verification but didn't make today's five-item cap: a paper reading French educator Fernand Deligny's non-verbal "wander lines" mapping of autistic children's movement through philosopher Charles Sanders Peirce's idea of a "community of enquiry"; Kumamoto Prefecture, Japan, opening an official donation drive for cultural properties damaged in this year's earthquakes; a Bangkok developer building 2027 design-festival programming on an 1892 royal road-survey map of the city's Song Wat district; and a weak item on preservation vendor HistoryIT's acquisition of a smaller rival, LifeWeb 360.</li>
+    <li>Seven further items were checked and dropped as duplicates of material already covered in earlier research, including an architecture firm's archive donation to a Chicago museum, a designer's studio archive touring to Hamburg, an arts foundation's digitization budget, a UK government rights-licensing platform, a content-management funding round, and a Japanese government exhibition on modernist architecture documentation — the last of these now a seventh-plus repeat of the same material, and a duplicate-checking gap recurred for a third time this week on two other items.</li>
+    <li>No corrections to a standing decision arose from this run.</li>
+  </ul>
 </div>
 
 <footer class="page-foot">
